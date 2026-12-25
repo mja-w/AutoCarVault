@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AutoCarVault.Api/AutoCarVault.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/AutoCarVault.Modules.Listings/AutoCarVault.Modules.Listings.csproj" />
+  </Folder>
+</Solution>
